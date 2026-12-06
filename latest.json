@@ -1,7 +1,7 @@
 {
-    "version": "1.19.1",
-    "releaseDate": "2026-10-31",
-    "releaseNotes": "支持macos，优化UI界面，修复已知问题，提升稳定性。",
+    "version": "1.22.3",
+    "releaseDate": "2026-12-05",
+    "releaseNotes": "本地表格识别与导出 Excel\n滚动长截图后直接取字（OCR）\n横向（右方向）滚动长截图\n设置中心四种配色\n历史截图右键继续编辑标注\n记忆上一次截图位置\n快捷键显示 / 隐藏全部桌面贴图\n视频编辑的交互与 UI 优化",
     "required": false,
     "minVersion": "0.0.0",
     "downloads": {
@@ -9,29 +9,29 @@
             "name": "绿色版便携版",
             "description": "解压即用，体积更小",
             "size": "",
-            "github": "https://github.com/yun-cun-li/PixWit/releases/download/v1.19.1/PixWit-1.19.1-Windows-x64-Portable.7z",
-            "gitee": "https://gitee.com/bjs1999/PixWit/releases/download/v1.19.1/PixWit-1.19.1-Windows-x64-Portable.7z",
-            "baiduPan": "https://pan.baidu.com/s/1qngHaV2q645ueLtQF5JiBQ?pwd=d5hg"
+            "github": "https://github.com/yun-cun-li/PixWit/releases/download/v1.22.3/PixWit-1.22.3-Windows-x64-Portable.7z",
+            "gitee": "https://gitee.com/bjs1999/PixWit/releases/download/v1.22.3/PixWit-1.22.3-Windows-x64-Portable.7z",
+            "baiduPan": "https://pan.baidu.com/s/13jtrFHkNoLHgo0Dhsiwp7g?pwd=khr3"
 
         },
         "setup": {
             "name": "安装版",
             "description": "一键安装，自动配置",
             "size": "",
-            "github": "https://github.com/yun-cun-li/PixWit/releases/download/v1.19.1/PixWit-1.19.1-Windows-x64-Setup.exe",
-            "gitee": "https://gitee.com/bjs1999/PixWit/releases/download/v1.19.1/PixWit-1.19.1-Windows-x64-Setup.exe",
-            "baiduPan": "https://pan.baidu.com/s/1bbCdrwsfMkD60MTdtkUDiw?pwd=je7n"
+            "github": "https://github.com/yun-cun-li/PixWit/releases/download/v1.22.3/PixWit-1.22.3-Windows-x64-Setup.exe",
+            "gitee": "https://gitee.com/bjs1999/PixWit/releases/download/v1.22.3/PixWit-1.22.3-Windows-x64-Setup.exe",
+            "baiduPan": "https://pan.baidu.com/s/1MG2qp1hPYf_bBhgED8P9Ew?pwd=xbkt"
 
         },
         "macos_dmg": {
             "name": "macOS 版",
             "description": "拖入「应用程序」即可使用",
-            "version": "1.19.0",
+            "version": "1.22.3",
             "requirements": "macOS 14+ · Apple Silicon",
             "size": "",
-            "github": "https://github.com/yun-cun-li/PixWit/releases/download/v1.19.1/PixWit-1.19.1-macOS-arm64.dmg",
-            "gitee":  "https://gitee.com/bjs1999/PixWit/releases/download/v1.19.1/PixWit-1.19.1-macOS-arm64.dmg",
-            "baiduPan": "https://pan.baidu.com/s/1cbWYfNf9-tL3BkC7VvKHTg?pwd=j3m7"
+            "github": "https://github.com/yun-cun-li/PixWit/releases/download/v1.22.3/PixWit-1.22.3-macOS-arm64.dmg",
+            "gitee":  "https://gitee.com/bjs1999/PixWit/releases/download/v1.22.3/PixWit-1.22.3-macOS-arm64.dmg",
+            "baiduPan": "https://pan.baidu.com/s/1UM7LJgtM0VfmEIo2j1UD3A?pwd=nrn4"
         }
     },
     "releaseUrls": {
@@ -39,4 +39,3 @@
         "gitee": "https://gitee.com/bjs1999/PixWit/releases"
     }
 }
-
